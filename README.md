@@ -150,8 +150,8 @@ Browser displays: price + range + label
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/jordan-car-price-predictor.git
-cd jordan-car-price-predictor/car_price_app
+git clone https://github.com/amrbaniyaseen/Jordanian-Car-Price-Prediction-Project-JCPPP.git
+cd Jordanian-Car-Price-Prediction-Project-JCPPP
 ```
 
 ### 2. Install dependencies
